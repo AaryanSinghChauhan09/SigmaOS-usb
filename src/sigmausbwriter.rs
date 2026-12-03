@@ -1,6 +1,6 @@
 //! SigmaUSBWriter - Live USB Creation Tool
 //!
-//! Inspired by Linux Mint's Mintstick and Etcher, this module provides comprehensive
+//! SigmaOS-native component's Mintstick and Etcher, this module provides comprehensive
 //! USB image writing capabilities including image validation, device selection, and
 //! progress tracking.
 
