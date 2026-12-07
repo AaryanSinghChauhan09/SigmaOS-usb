@@ -4,7 +4,6 @@
 //! USB image writing capabilities including image validation, device selection, and
 //! progress tracking.
 
-
 extern crate alloc;
 use alloc::collections::BTreeMap;
 use alloc::string::String;
