@@ -468,7 +468,7 @@ mod tests {
     fn test_sigmausbwriter_list_suitable() {
         let mut writer = SigmaUSBWriter::new();
 
-        let mut device1 = USBDevice::new(
+        let device1 = USBDevice::new(
             "usb1".to_string(),
             "USB Drive 1".to_string(),
             "/dev/sdb".to_string(),
