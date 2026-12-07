@@ -135,7 +135,11 @@ impl WriteJob {
     /// Update progress percentage
     pub fn update_progress(&mut self) {
         if self.image_size > 0 {
-            self.progress_percent = ((self.bytes_written * 100) / self.image_size) as u8;
+            self.progress_percent = self
+                .bytes_written
+                .saturating_mul(100)
+                .checked_div(self.image_size)
+                .unwrap_or(0) as u8;
         }
     }
 
