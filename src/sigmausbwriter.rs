@@ -572,7 +572,7 @@ mod tests {
 
     #[test]
     fn test_global_instance() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmausbwriter();
 
         assert!(get_sigmausbwriter().is_some());
@@ -586,7 +586,7 @@ mod tests {
 
     #[test]
     fn test_convenience_create_write_job() {
-        let _guard = GLOBAL_TEST_LOCK.lock().unwrap();
+        let _guard = GLOBAL_TEST_LOCK.lock().unwrap_or_else(|e| e.into_inner());
         init_sigmausbwriter();
 
         let job = WriteJob::new(
