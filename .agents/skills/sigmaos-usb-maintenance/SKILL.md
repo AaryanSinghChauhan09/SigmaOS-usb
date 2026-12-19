@@ -1,6 +1,6 @@
 ---
 name: sigmaos-usb-maintenance
-description: Maintain SigmaOS-usb (system): SigmaOS SigmaOS-usb
+description: "Maintain SigmaOS-usb (system): SigmaOS SigmaOS-usb"
 ---
 
 # SigmaOS-usb Maintenance & Parity Skill
