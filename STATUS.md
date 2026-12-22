@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS SigmaOS-usb
+- **Description:** USB device-driver component and live-USB writer tool for SigmaOS.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-usb` · Version `0.1.0` · Kind `hardware_driver` · Category `Device Drivers`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
