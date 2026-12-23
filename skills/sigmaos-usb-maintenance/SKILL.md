@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-usb` code, tests, manifests, or docum
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | None declared |
+| **Provides** | "sigmaos-usb" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
