@@ -1,7 +1,7 @@
 # SigmaOS-usb
 
 - **Description:** USB device-driver component and live-USB writer tool for SigmaOS.
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~628 non-empty LOC
 - **Tests:** `tests/` present
 - **Provides:** `sigmaos-usb`
